@@ -288,7 +288,7 @@ aside:
     category: true
   card_author:
     enable: true
-    description: 正在学习软件工程与编程。
+    description: 保持热爱，探索世界。
     button:
       enable: true
       icon: fab fa-github
