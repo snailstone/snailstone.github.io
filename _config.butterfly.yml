@@ -1076,9 +1076,12 @@ inject:
     # - <link rel="stylesheet" href="/xxx.css">
     - <link rel="stylesheet" href="/css/hero-stars.css">
     - <link rel="stylesheet" href="/css/hero-polish.css">
+    - <link rel="stylesheet" href="/css/category-nav.css">
   bottom:
     # - <script src="xxxx"></script>
     - <script src="/js/hero-stars.js"></script>
+    - <script src="/js/category-nav-data.js"></script>
+    - <script src="/js/category-nav.js"></script>
 
 # CDN Settings
 # Don't modify the following settings unless you know how they work
