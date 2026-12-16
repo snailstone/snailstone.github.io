@@ -59,7 +59,7 @@ favicon: /img/avatar.png
 
 avatar:
   img: /img/avatar.png
-  effect: true
+  effect: false
 
 # Disable all banner images
 disable_top_img: false
@@ -99,9 +99,9 @@ background:
 
 cover:
   # Disable the cover or not
-  index_enable: true
-  aside_enable: true
-  archives_enable: true
+  index_enable: false
+  aside_enable: false
+  archives_enable: false
   # When cover is not set, the default cover is displayed
   default_cover:
     - /img/banner.svg
@@ -178,7 +178,7 @@ subtitle:
 # 5: Info displayed on the cover
 # 6: Masonry layout - Cover on top, info on the bottom
 # 7: Masonry layout - Info displayed on the cover
-index_layout: 3
+index_layout: 4
 
 # Display the article introduction on homepage
 # 1: description
@@ -349,7 +349,7 @@ aside:
     # Sort of order. 1, asc for ascending; -1, desc for descending
     order: -1
   card_webinfo:
-    enable: true
+    enable: false
     post_count: true
     last_push_date: true
     sort_order:
@@ -442,9 +442,9 @@ wordcount:
 
 # Busuanzi count for PV / UV in site
 busuanzi:
-  site_uv: true
-  site_pv: true
-  page_pv: true
+  site_uv: false
+  site_pv: false
+  page_pv: false
   # Some third-party providers look for different element IDs/classes.
   # Leave blank to keep the default busuanzi IDs (`busuanzi_value_*`).
   element_id:
@@ -1074,8 +1074,11 @@ css_prefix: true
 inject:
   head:
     # - <link rel="stylesheet" href="/xxx.css">
+    - <link rel="stylesheet" href="/css/hero-stars.css">
+    - <link rel="stylesheet" href="/css/hero-polish.css">
   bottom:
     # - <script src="xxxx"></script>
+    - <script src="/js/hero-stars.js"></script>
 
 # CDN Settings
 # Don't modify the following settings unless you know how they work

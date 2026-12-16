@@ -1,0 +1,14 @@
+/* 首页头部动态繁星画布：位于背景图之上、标题文字之下，不拦截鼠标事件 */
+#hero-starfield {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  display: block;
+  /* 独立合成层：画布逐帧更新时不触发页头背景图重绘 */
+  will-change: transform;
+  contain: layout paint;
+}
