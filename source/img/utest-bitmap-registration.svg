@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="806" viewBox="0 0 720 806" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<title id="title">两个目标文件，怎样变成两个测试用例？</title><desc id="desc">两个源文件各导出一条注册记录，链接脚本将两条共四十字节的记录放在一起。utest 读取表，逐一执行测试。</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#8aa3ad"/></marker></defs>
+<rect x="0" y="0" width="720" height="806" rx="18" fill="#f3f7f8" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="720" height="94" rx="18" fill="#103443" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="65" width="720" height="29" rx="0" fill="#103443" stroke="none" stroke-width="1.5"/>
+<text x="26" y="31" font-size="16" font-weight="600" fill="#92e4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace">RT-THREAD   /   UTEST</text>
+<text x="692" y="31" font-size="16" font-weight="600" fill="#92e4d6" text-anchor="end" font-family="DejaVu Sans Mono, monospace">03 / 03</text>
+<text x="26" y="72" font-size="29" font-weight="700" fill="#ffffff" text-anchor="start">两个目标文件，怎样变成两个测试用例？</text>
+<rect x="20" y="120" width="329" height="120" rx="12" fill="#ffffff" stroke="#cbdde2" stroke-width="1.5"/>
+<rect x="21" y="134" width="5" height="92" rx="2" fill="#2059a1" stroke="none" stroke-width="1.5"/>
+<text x="184.5" y="156" font-size="23" font-weight="700" fill="#2059a1" text-anchor="middle">bitmap_tc.o</text>
+<text x="184.5" y="193" font-size="20" font-weight="500" fill="#143745" text-anchor="middle">UTEST_TC_EXPORT</text>
+<text x="184.5" y="225" font-size="20" font-weight="500" fill="#143745" text-anchor="middle">一条 Bitmap 注册记录</text>
+<rect x="371" y="120" width="329" height="120" rx="12" fill="#ffffff" stroke="#cbdde2" stroke-width="1.5"/>
+<rect x="372" y="134" width="5" height="92" rx="2" fill="#006959" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="156" font-size="23" font-weight="700" fill="#006959" text-anchor="middle">memheap_tc.o</text>
+<text x="535.5" y="193" font-size="20" font-weight="500" fill="#143745" text-anchor="middle">UTEST_TC_EXPORT</text>
+<text x="535.5" y="225" font-size="20" font-weight="500" fill="#143745" text-anchor="middle">一条 Memheap 注册记录</text>
+<path d="M185 240V263H535V240" fill="none" stroke="#8aa3ad" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M360 263V294" fill="none" stroke="#8aa3ad" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="20" y="299" width="680" height="256" rx="14" fill="#ffffff" stroke="#cbdde2" stroke-width="1.5"/>
+<text x="360" y="339" font-size="23" font-weight="700" fill="#143745" text-anchor="middle">link_smart.lds  ·  KEEP(*(UtestTcTab))</text>
+<text x="42" y="382" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start" font-family="DejaVu Sans Mono, monospace">0xc00d411c</text>
+<text x="42" y="449" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start" font-family="DejaVu Sans Mono, monospace">0xc00d4130</text>
+<text x="42" y="516" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start" font-family="DejaVu Sans Mono, monospace">0xc00d4144</text>
+<rect x="190" y="376" width="484" height="66" rx="6" fill="#e6f0ff" stroke="none" stroke-width="1.5"/>
+<rect x="190" y="443" width="484" height="66" rx="6" fill="#dcf5ec" stroke="none" stroke-width="1.5"/>
+<text x="208" y="417" font-size="23" font-weight="700" fill="#2059a1" text-anchor="start">Bitmap</text>
+<text x="208" y="484" font-size="23" font-weight="700" fill="#006959" text-anchor="start">Memheap</text>
+<text x="651" y="417" font-size="20" font-weight="600" fill="#2059a1" text-anchor="end">0x14 字节</text>
+<text x="651" y="484" font-size="20" font-weight="600" fill="#006959" text-anchor="end">0x14 字节</text>
+<path d="M360 555V591" fill="none" stroke="#8aa3ad" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="70" y="596" width="580" height="115" rx="12" fill="#ffffff" stroke="#cbdde2" stroke-width="1.5"/>
+<rect x="71" y="610" width="5" height="87" rx="2" fill="#634393" stroke="none" stroke-width="1.5"/>
+<text x="360" y="632" font-size="23" font-weight="700" fill="#634393" text-anchor="middle">utest.c 读取注册表并调用入口函数</text>
+<text x="360" y="669" font-size="20" font-weight="500" fill="#143745" text-anchor="middle">Bitmap 执行 5 个单元，Memheap 执行 1 个单元</text>
+<text x="360" y="701" font-size="20" font-weight="500" fill="#143745" text-anchor="middle"></text>
+<text x="360" y="766" font-size="24" font-weight="700" fill="#103443" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">2 tests from 2 testcase ran.</text>
+</svg>

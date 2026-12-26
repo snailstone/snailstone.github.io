@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1064" viewBox="0 0 720 1064" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<title id="title">从一次 PR 到一条测试结果</title><desc id="desc">GitHub Actions 分配任务。Kconfig 和配置片段共同决定有效配置。SCons 选源码，链接器收集测试，QEMU 启动固件，utest 输出日志，工作流检查目标用例。</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#8aa3ad"/></marker></defs>
+<rect x="0" y="0" width="720" height="1064" rx="18" fill="#f3f7f8" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="720" height="94" rx="18" fill="#103443" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="65" width="720" height="29" rx="0" fill="#103443" stroke="none" stroke-width="1.5"/>
+<text x="26" y="31" font-size="16" font-weight="600" fill="#92e4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace">RT-THREAD   /   UTEST</text>
+<text x="692" y="31" font-size="16" font-weight="600" fill="#92e4d6" text-anchor="end" font-family="DejaVu Sans Mono, monospace">01 / 03</text>
+<text x="26" y="72" font-size="29" font-weight="700" fill="#ffffff" text-anchor="start">从一次 PR 到一条测试结果</text>
+<rect x="22" y="118" width="676" height="111" rx="14" fill="#ffffff" stroke="#d7e3e7" stroke-width="1.5"/>
+<rect x="38" y="135" width="130" height="77" rx="10" fill="#2059a1" stroke="none" stroke-width="1.5"/>
+<text x="103" y="165" font-size="18" font-weight="650" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">01</text>
+<text x="103" y="196" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">CI 选任务</text>
+<text x="187" y="161" font-size="24" font-weight="700" fill="#2059a1" text-anchor="start">utest_auto_run.yml</text>
+<text x="187" y="199" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start">矩阵选择内核类型和 libadt.cfg</text>
+<rect x="22" y="251" width="676" height="111" rx="14" fill="#ffffff" stroke="#d7e3e7" stroke-width="1.5"/>
+<rect x="38" y="268" width="130" height="77" rx="10" fill="#2059a1" stroke="none" stroke-width="1.5"/>
+<text x="103" y="298" font-size="18" font-weight="650" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">02</text>
+<text x="103" y="329" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">合成配置</text>
+<text x="187" y="294" font-size="24" font-weight="700" fill="#2059a1" text-anchor="start">BSP 的 .config  +  配置片段</text>
+<text x="187" y="332" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start">追加公共开关，Smart 还要追加 rtsmart.cfg</text>
+<path d="M103 214V265" fill="none" stroke="#8aa3ad" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="22" y="384" width="676" height="111" rx="14" fill="#ffffff" stroke="#d7e3e7" stroke-width="1.5"/>
+<rect x="38" y="401" width="130" height="77" rx="10" fill="#006959" stroke="none" stroke-width="1.5"/>
+<text x="103" y="431" font-size="18" font-weight="650" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">03</text>
+<text x="103" y="462" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">解析规则</text>
+<text x="187" y="427" font-size="24" font-weight="700" fill="#006959" text-anchor="start">Kconfig  →  .config  →  rtconfig.h</text>
+<text x="187" y="465" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start">读取 Kconfig，按依赖更新 .config 并生成宏</text>
+<path d="M103 347V398" fill="none" stroke="#8aa3ad" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="22" y="517" width="676" height="111" rx="14" fill="#ffffff" stroke="#d7e3e7" stroke-width="1.5"/>
+<rect x="38" y="534" width="130" height="77" rx="10" fill="#006959" stroke="none" stroke-width="1.5"/>
+<text x="103" y="564" font-size="18" font-weight="650" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">04</text>
+<text x="103" y="595" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">选择源码</text>
+<text x="187" y="560" font-size="24" font-weight="700" fill="#006959" text-anchor="start">SConstruct  →  SConscript</text>
+<text x="187" y="598" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start">GetDepend 查询宏，选中 bitmap_tc.c</text>
+<path d="M103 480V531" fill="none" stroke="#8aa3ad" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="22" y="650" width="676" height="111" rx="14" fill="#ffffff" stroke="#d7e3e7" stroke-width="1.5"/>
+<rect x="38" y="667" width="130" height="77" rx="10" fill="#634393" stroke="none" stroke-width="1.5"/>
+<text x="103" y="697" font-size="18" font-weight="650" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">05</text>
+<text x="103" y="728" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">编译链接</text>
+<text x="187" y="693" font-size="24" font-weight="700" fill="#634393" text-anchor="start">bitmap_tc.o  →  rtthread.elf</text>
+<text x="187" y="731" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start">链接器保留注册表，再导出 rtthread.bin</text>
+<path d="M103 613V664" fill="none" stroke="#8aa3ad" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="22" y="783" width="676" height="111" rx="14" fill="#ffffff" stroke="#d7e3e7" stroke-width="1.5"/>
+<rect x="38" y="800" width="130" height="77" rx="10" fill="#634393" stroke="none" stroke-width="1.5"/>
+<text x="103" y="830" font-size="18" font-weight="650" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">06</text>
+<text x="103" y="861" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">运行用例</text>
+<text x="187" y="826" font-size="24" font-weight="700" fill="#634393" text-anchor="start">QEMU  →  utest.c</text>
+<text x="187" y="864" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start">启动固件，框架按注册表调用 testcase()</text>
+<path d="M103 746V797" fill="none" stroke="#8aa3ad" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="22" y="916" width="676" height="111" rx="14" fill="#ffffff" stroke="#d7e3e7" stroke-width="1.5"/>
+<rect x="38" y="933" width="130" height="77" rx="10" fill="#994920" stroke="none" stroke-width="1.5"/>
+<text x="103" y="963" font-size="18" font-weight="650" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">07</text>
+<text x="103" y="994" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">CI 验收</text>
+<text x="187" y="959" font-size="24" font-weight="700" fill="#994920" text-anchor="start">QEMU 日志  →  检查步骤退出码</text>
+<text x="187" y="997" font-size="20" font-weight="500" fill="#415f6a" text-anchor="start">检查整体结果，再按注册名核对 Bitmap</text>
+<path d="M103 879V930" fill="none" stroke="#8aa3ad" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+</svg>
